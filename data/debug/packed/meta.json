@@ -1,0 +1,16 @@
+{
+  "documents": 2000,
+  "raw_chars": 120487,
+  "total_tokens": 28685,
+  "avg_tokens_per_doc": 14.3425,
+  "skipped_samples": 0,
+  "num_blocks": 55,
+  "sequence_length": 512,
+  "block_length": 513,
+  "dtype": "uint16",
+  "tokenizer_path": "data/debug/tokenizer/tokenizer.json",
+  "eos_token_id": 2,
+  "vocab_size": 965,
+  "tokens_file": "tokens.bin",
+  "remainder_tokens": 470
+}

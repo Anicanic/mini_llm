@@ -1,0 +1,2000 @@
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "print('hello world')\nprint('hello world')\n"}
+{"text": "[doc1] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc1] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc1] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc1] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc1] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc1] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc1] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc1] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc1] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc2] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc2] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc2] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc2] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc2] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc2] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc2] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc2] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc2] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc3] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc3] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc3] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc3] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc3] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc3] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc3] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc3] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc3] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc4] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc4] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc4] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc4] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc4] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc4] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc4] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc4] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc4] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc5] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc5] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc5] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc5] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc5] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc5] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc5] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc5] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc5] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc6] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc6] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc6] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc6] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc6] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc6] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc6] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc6] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc6] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc7] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc7] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc7] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc7] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc7] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc7] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc7] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc7] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc7] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc8] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc8] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc8] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc8] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc8] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc8] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc8] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc8] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc8] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc9] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc9] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc9] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc9] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc9] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc9] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc9] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc9] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc9] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc10] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc10] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc10] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc10] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc10] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc10] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc10] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc10] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc10] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc11] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc11] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc11] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc11] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc11] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc11] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc11] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc11] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc11] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc12] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc12] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc12] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc12] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc12] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc12] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc12] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc12] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc12] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc13] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc13] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc13] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc13] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc13] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc13] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc13] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc13] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc13] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc14] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc14] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc14] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc14] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc14] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc14] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc14] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc14] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc14] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc15] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc15] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc15] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc15] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc15] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc15] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc15] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc15] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc15] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc16] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc16] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc16] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc16] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc16] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc16] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc16] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc16] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc16] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc17] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc17] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc17] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc17] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc17] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc17] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc17] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc17] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc17] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc18] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc18] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc18] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc18] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc18] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc18] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc18] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc18] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc18] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc19] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc19] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc19] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc19] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc19] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc19] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc19] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc19] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc19] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc20] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc20] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc20] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc20] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc20] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc20] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc20] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc20] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc20] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc21] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc21] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc21] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc21] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc21] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc21] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc21] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc21] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc21] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc22] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc22] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc22] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc22] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc22] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc22] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc22] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc22] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc22] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc23] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc23] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc23] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc23] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc23] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc23] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc23] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc23] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc23] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc24] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc24] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc24] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc24] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc24] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc24] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc24] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc24] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc24] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc25] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc25] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc25] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc25] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc25] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc25] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc25] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc25] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc25] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc26] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc26] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc26] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc26] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc26] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc26] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc26] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc26] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc26] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc27] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc27] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc27] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc27] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc27] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc27] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc27] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc27] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc27] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc28] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc28] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc28] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc28] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc28] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc28] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc28] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc28] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc28] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc29] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc29] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc29] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc29] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc29] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc29] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc29] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc29] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc29] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc30] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc30] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc30] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc30] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc30] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc30] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc30] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc30] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc30] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc31] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc31] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc31] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc31] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc31] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc31] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc31] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc31] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc31] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc32] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc32] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc32] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc32] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc32] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc32] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc32] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc32] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc32] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc33] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc33] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc33] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc33] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc33] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc33] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc33] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc33] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc33] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc34] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc34] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc34] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc34] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc34] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc34] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc34] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc34] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc34] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc35] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc35] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc35] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc35] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc35] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc35] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc35] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc35] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc35] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc36] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc36] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc36] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc36] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc36] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc36] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc36] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc36] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc36] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc37] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc37] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc37] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc37] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc37] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc37] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc37] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc37] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc37] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc38] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc38] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc38] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc38] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc38] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc38] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc38] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc38] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc38] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc39] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc39] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc39] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc39] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc39] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc39] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc39] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc39] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc39] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc40] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc40] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc40] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc40] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc40] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc40] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc40] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc40] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc40] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc41] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc41] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc41] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc41] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc41] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc41] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc41] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc41] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc41] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc42] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc42] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc42] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc42] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc42] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc42] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc42] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc42] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc42] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc43] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc43] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc43] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc43] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc43] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc43] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc43] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc43] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc43] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc44] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc44] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc44] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc44] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc44] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc44] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc44] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc44] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc44] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc45] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc45] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc45] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc45] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc45] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc45] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc45] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc45] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc45] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc46] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc46] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc46] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc46] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc46] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc46] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc46] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc46] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc46] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc47] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc47] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc47] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc47] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc47] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc47] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc47] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc47] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc47] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc48] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc48] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc48] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc48] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc48] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc48] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc48] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc48] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc48] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc49] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc49] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc49] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc49] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc49] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc49] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc49] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc49] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc49] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc50] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc50] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc50] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc50] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc50] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc50] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc50] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc50] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc50] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc51] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc51] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc51] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc51] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc51] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc51] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc51] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc51] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc51] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc52] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc52] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc52] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc52] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc52] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc52] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc52] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc52] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc52] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc53] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc53] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc53] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc53] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc53] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc53] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc53] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc53] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc53] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc54] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc54] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc54] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc54] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc54] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc54] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc54] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc54] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc54] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc55] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc55] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc55] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc55] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc55] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc55] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc55] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc55] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc55] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc56] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc56] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc56] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc56] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc56] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc56] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc56] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc56] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc56] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc57] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc57] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc57] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc57] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc57] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc57] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc57] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc57] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc57] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc58] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc58] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc58] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc58] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc58] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc58] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc58] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc58] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc58] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc59] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc59] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc59] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc59] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc59] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc59] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc59] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc59] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc59] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc60] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc60] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc60] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc60] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc60] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc60] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc60] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc60] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc60] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc61] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc61] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc61] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc61] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc61] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc61] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc61] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc61] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc61] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc62] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc62] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc62] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc62] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc62] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc62] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc62] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc62] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc62] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc63] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc63] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc63] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc63] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc63] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc63] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc63] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc63] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc63] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc64] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc64] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc64] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc64] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc64] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc64] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc64] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc64] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc64] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc65] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc65] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc65] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc65] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc65] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc65] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc65] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc65] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc65] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc66] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc66] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc66] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc66] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc66] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc66] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc66] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc66] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc66] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc67] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc67] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc67] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc67] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc67] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc67] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc67] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc67] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc67] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc68] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc68] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc68] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc68] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc68] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc68] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc68] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc68] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc68] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc69] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc69] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc69] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc69] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc69] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc69] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc69] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc69] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc69] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc70] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc70] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc70] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc70] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc70] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc70] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc70] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc70] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc70] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc71] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc71] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc71] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc71] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc71] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc71] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc71] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc71] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc71] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc72] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc72] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc72] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc72] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc72] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc72] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc72] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc72] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc72] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc73] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc73] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc73] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc73] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc73] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc73] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc73] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc73] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc73] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc74] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc74] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc74] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc74] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc74] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc74] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc74] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc74] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc74] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc75] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc75] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc75] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc75] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc75] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc75] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc75] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc75] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc75] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc76] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc76] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc76] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc76] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc76] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc76] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc76] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc76] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc76] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc77] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc77] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc77] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc77] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc77] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc77] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc77] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc77] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc77] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc78] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc78] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc78] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc78] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc78] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc78] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc78] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc78] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc78] print('hello world')\nprint('hello world')\n"}
+{"text": "[doc79] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "机器学习是人工智能的一个重要分支，它通过数据学习模式。"}
+{"text": "深度学习使用多层神经网络来学习复杂的特征表示。"}
+{"text": "[doc79] 自然语言处理使计算机能够理解、生成和处理人类语言。"}
+{"text": "Transformer 架构通过自注意力机制建模序列依赖关系。"}
+{"text": "The quick brown fox jumps over the lazy dog."}
+{"text": "[doc79] Large language models learn statistical patterns from text."}
+{"text": "Self-attention lets each token gather context from the sequence."}
+{"text": "Rotary position embeddings encode relative positions in queries and keys."}
+{"text": "[doc79] Grouped query attention reduces KV cache memory while preserving quality."}
+{"text": "def add(a: int, b: int) -> int:\n    \"\"\"Return the sum of a and b.\"\"\"\n    return a + b\n"}
+{"text": "import torch\nimport torch.nn as nn\n\nclass TinyMLP(nn.Module):\n    def __init__(self, dim: int) -> None:\n        super().__init__()\n        self.fc = nn.Linear(dim, dim)\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return torch.relu(self.fc(x))\n"}
+{"text": "[doc79] for i in range(10):\n    print(f'hello {i}')\n"}
+{"text": "训练语言模型需要准备语料、分词器、模型结构和优化器。"}
+{"text": "因果语言模型通过预测下一个 token 来学习语言分布。"}
+{"text": "[doc79] KV Cache speeds up autoregressive decoding by reusing past keys and values."}
+{"text": "RMSNorm normalizes activations using the root-mean-square statistic."}
+{"text": "SwiGLU combines a SiLU gate with a linear projection for better MLP capacity."}
+{"text": "[doc79] 预训练完成后可以用贪婪或采样策略进行文本生成。"}
+{"text": "Byte-Pair Encoding builds a subword vocabulary from frequent merges."}
+{"text": "人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "[doc79] 人工智能的主要作用是帮助人类处理信息和做出决策。"}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "The transformer block applies attention then an MLP with residual links."}
+{"text": "[doc79] print('hello world')\nprint('hello world')\n"}

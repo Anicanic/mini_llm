@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mini-llm"
+version = "0.1.0"
+description = "Teaching-grade Llama-style decoder-only Transformer from scratch"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "torch",
+  "tokenizers",
+  "pyyaml",
+  "numpy>=1.26,<2",
+  "safetensors",
+  "tensorboard",
+  "tqdm",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

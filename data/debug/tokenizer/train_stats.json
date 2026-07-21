@@ -1,0 +1,10 @@
+{
+  "documents": 2000,
+  "skipped_empty": 0,
+  "skipped_bad_json": 0,
+  "skipped_missing_text": 0,
+  "total_chars": 120487,
+  "vocab_size": 965,
+  "requested_vocab_size": 8192,
+  "min_frequency": 2
+}

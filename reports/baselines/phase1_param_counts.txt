@@ -1,0 +1,4 @@
+debug_30m.yaml: params=29,368,832 (29.37M) closed_form=29,368,832 meta=False
+small_120m.yaml: params=116,411,136 (116.41M) closed_form=116,411,136 meta=False
+medium_300m.yaml: params=303,350,784 (303.35M) closed_form=303,350,784 meta=True
+target_1p3b.yaml: params=1,273,595,904 (1273.60M) closed_form=1,273,595,904 meta=True

@@ -1,0 +1,26 @@
+[
+  {
+    "path": "checkpoints/debug_30m/step_000100",
+    "global_step": 100,
+    "consumed_tokens": 819200,
+    "model_file": "model.safetensors"
+  },
+  {
+    "path": "checkpoints/debug_30m/step_000200",
+    "global_step": 200,
+    "consumed_tokens": 1638400,
+    "model_file": "model.safetensors"
+  },
+  {
+    "path": "checkpoints/debug_30m/step_000220",
+    "global_step": 220,
+    "consumed_tokens": 1802240,
+    "model_file": "model.safetensors"
+  },
+  {
+    "path": "checkpoints/debug_30m/step_000225",
+    "global_step": 225,
+    "consumed_tokens": 1843200,
+    "model_file": "model.safetensors"
+  }
+]

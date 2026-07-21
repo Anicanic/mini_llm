@@ -1,0 +1,36 @@
+# Virtual env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Large / generated artifacts
+data/raw/
+data/processed/
+data/packed_v2/
+data/synthetic/
+artifacts/
+checkpoints/**
+!checkpoints/.gitkeep
+runs/
+reports/eval/
+*.bin
+*.safetensors
+*.pt
+!tests/**/*.pt
+
+# Logs / temp
+*.log
+tmp/
+_recovered/
+.DS_Store
+
+# Keep small debug metadata optionally out
+data/debug/packed/tokens.bin
