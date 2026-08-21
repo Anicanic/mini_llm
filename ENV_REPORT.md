@@ -1,12 +1,12 @@
 # Environment Report
 
-Generated at: `2026-07-20T09:46:12.517925+00:00`
+Generated at: `2026-08-19T03:03:17.511597+00:00`
 
 ## Python
 
 - Version: `3.11.11 (main, Mar 11 2025, 18:25:39) [GCC 11.4.0]`
 - Executable: `/mnt/volumes/ad-perception-al-sh01/jiaochenyuan312/data/mini_llm/.venv/bin/python`
-- Platform: `Linux-5.10.134-16.3.al8.x86_64-x86_64-with-glibc2.35`
+- Platform: `Linux-5.10.134-18.al8.x86_64-x86_64-with-glibc2.35`
 - Machine: `x86_64`
 
 ## PyTorch / CUDA
@@ -16,22 +16,15 @@ Generated at: `2026-07-20T09:46:12.517925+00:00`
 - CUDA available: `True`
 - bf16 supported: `True`
 - cuDNN: `8902`
-- GPU count: `8`
+- GPU count: `1`
 
 ## GPUs
 
-- GPU 0: **NVIDIA H20**, 95.08 GiB, SMs=78
-- GPU 1: **NVIDIA H20**, 95.08 GiB, SMs=78
-- GPU 2: **NVIDIA H20**, 95.08 GiB, SMs=78
-- GPU 3: **NVIDIA H20**, 95.08 GiB, SMs=78
-- GPU 4: **NVIDIA H20**, 95.08 GiB, SMs=78
-- GPU 5: **NVIDIA H20**, 95.08 GiB, SMs=78
-- GPU 6: **NVIDIA H20**, 95.08 GiB, SMs=78
-- GPU 7: **NVIDIA H20**, 95.08 GiB, SMs=78
+- GPU 0: **NVIDIA RTX5880-Ada-48Q**, 50.00 GiB, SMs=110
 
 ## Other packages
 
-- numpy_version: `2.4.6`
+- numpy_version: `1.26.4`
 - yaml_version: `6.0.3`
 - safetensors_version: `0.8.0`
 - tokenizers_version: `0.23.1`

@@ -1,0 +1,38 @@
+version: "2"
+mixture_name: zh_en_code_default
+notes: >
+  Example manifest. Replace paths with user-provided real corpora.
+  Do not auto-download large datasets.
+sources:
+  - name: chinese_general
+    path: data/raw/chinese_general
+    language: zh
+    category: general
+    license: UNKNOWN
+    redistributable: false
+    format: jsonl
+    description: Chinese general text (user supplied)
+  - name: english_general
+    path: data/raw/english_general
+    language: en
+    category: general
+    license: UNKNOWN
+    redistributable: false
+    format: jsonl
+    description: English general text (user supplied)
+  - name: code
+    path: data/raw/code
+    language: code
+    category: code
+    license: UNKNOWN
+    redistributable: false
+    format: directory
+    description: Python/C++ code (user supplied)
+  - name: technical_documents
+    path: data/raw/technical_documents
+    language: mixed
+    category: technical
+    license: UNKNOWN
+    redistributable: false
+    format: jsonl
+    description: Technical docs (user supplied)

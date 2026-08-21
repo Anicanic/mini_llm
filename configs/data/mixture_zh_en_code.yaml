@@ -1,0 +1,14 @@
+seed: 20260721
+sources:
+  - name: chinese_general
+    path: data/processed/chinese_general/train
+    target_weight: 0.40
+  - name: english_general
+    path: data/processed/english_general/train
+    target_weight: 0.30
+  - name: code
+    path: data/processed/code/train
+    target_weight: 0.20
+  - name: technical_documents
+    path: data/processed/technical_documents/train
+    target_weight: 0.10

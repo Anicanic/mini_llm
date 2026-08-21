@@ -1,0 +1,6 @@
+{"id": "py_fn_1", "category": "python_function", "prompt": "def binary_search(arr, target):\n    lo, hi = 0, len(arr) - 1\n    while lo <= hi:\n"}
+{"id": "cpp_fn_1", "category": "cpp_function", "prompt": "int factorial(int n) {\n    if (n <= 1) return 1;\n"}
+{"id": "py_branch_1", "category": "branch", "prompt": "def abs_val(x):\n    if x < 0:\n"}
+{"id": "py_loop_1", "category": "loop", "prompt": "total = 0\nfor i in range(10):\n"}
+{"id": "py_struct_1", "category": "data_structure", "prompt": "class Node:\n    def __init__(self, value):\n"}
+{"id": "py_comment_1", "category": "comment_continue", "prompt": "# Compute the moving average of a list\ndef moving_average(xs, k):\n"}

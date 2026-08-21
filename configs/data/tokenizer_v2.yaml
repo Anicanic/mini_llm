@@ -1,0 +1,11 @@
+vocab_candidates: [16384, 24000, 32000]
+min_frequency: 2
+special_tokens:
+  - <pad>
+  - <bos>
+  - <eos>
+  - <unk>
+output_dir: artifacts/tokenizer_v2
+eval_sample_path: data/synthetic/tokenizer_eval_sample.jsonl
+train_corpus_glob: data/processed/*/train/*.jsonl
+seed: 20260721

@@ -27,6 +27,10 @@ where = ["src"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["src"]
+markers = [
+  "integration: heavier integration tests",
+  "slow: long-running tests excluded from default CI loops",
+]
 
 [tool.ruff]
 line-length = 100

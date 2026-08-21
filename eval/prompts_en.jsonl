@@ -1,0 +1,5 @@
+{"id": "en_fact_1", "category": "factual", "prompt": "The capital of France is"}
+{"id": "en_explain_1", "category": "explanation", "prompt": "In simple terms, gradient descent is"}
+{"id": "en_story_1", "category": "story", "prompt": "Once upon a time in a quiet library,"}
+{"id": "en_tech_1", "category": "technical", "prompt": "Rotary position embeddings are used to"}
+{"id": "en_reason_1", "category": "reasoning", "prompt": "If all cats are animals, and some animals are black, then"}

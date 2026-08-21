@@ -1,0 +1,6 @@
+{"id": "zh_fact_1", "category": "factual", "prompt": "中国的首都是"}
+{"id": "zh_common_1", "category": "commonsense", "prompt": "下雨天出门通常需要带"}
+{"id": "zh_explain_1", "category": "explanation", "prompt": "简单解释什么是机器学习："}
+{"id": "zh_story_1", "category": "story", "prompt": "从前有一座靠海的小村庄，那里的人们"}
+{"id": "zh_tech_1", "category": "technical", "prompt": "Transformer 中的自注意力机制主要用于"}
+{"id": "zh_math_1", "category": "math_text", "prompt": "如果一个正方形的边长是 3，那么它的面积是"}

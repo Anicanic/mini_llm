@@ -1,0 +1,36 @@
+{
+  "input_after_filter": 2400,
+  "filter_reject_counts": {},
+  "privacy_totals": {
+    "email": 0,
+    "phone": 0,
+    "ipv4": 0,
+    "private_key": 0,
+    "api_key_prefix": 0,
+    "access_token": 0,
+    "password_field": 0,
+    "id_card_like": 0,
+    "credit_card_like": 0
+  },
+  "dedup": {
+    "input": 2400,
+    "exact_duplicates": 11,
+    "near_duplicates": 278,
+    "kept": 2111,
+    "cross_source_exact": 0
+  },
+  "split": {
+    "train": 2071,
+    "validation": 13,
+    "test": 27,
+    "ratios": {
+      "train": 0.98,
+      "validation": 0.01,
+      "test": 0.01
+    },
+    "contamination_pairs": 0,
+    "contamination_examples": []
+  },
+  "manifest_hash": "9ccfb97eaf29201c3c467b01f0928f3c7c37fe0734472a1976e74fd8f0be7fec",
+  "rejection_log": "data/processed/rejection_log.jsonl"
+}

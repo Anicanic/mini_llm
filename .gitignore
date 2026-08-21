@@ -10,6 +10,11 @@ build/
 .pytest_cache/
 .ruff_cache/
 .mypy_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+.vscode/
+.idea/
 
 # Large / generated artifacts
 data/raw/
@@ -29,6 +34,7 @@ reports/eval/
 # Logs / temp
 *.log
 tmp/
+temp/
 _recovered/
 .DS_Store
 

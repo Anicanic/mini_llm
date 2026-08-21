@@ -18,9 +18,11 @@ from torch.utils.data import DataLoader
 from mini_llm.checkpoint import load_checkpoint, save_checkpoint, update_latest_symlink
 from mini_llm.config import ExperimentConfig
 from mini_llm.dataset import PackedBinaryDataset
+from mini_llm.metrics import SmoothedValue, parameter_norm, safe_perplexity
 from mini_llm.model import MiniLlamaForCausalLM
 from mini_llm.optimizer import build_optimizer
 from mini_llm.scheduler import build_scheduler, get_lr
+from mini_llm.streaming_dataset import PackedShardDataset
 
 LOGGER = logging.getLogger(__name__)
 
@@ -65,6 +67,38 @@ class TrainSummary:
     history: list[dict[str, Any]]
 
 
+class _NoOpSummaryWriter:
+    """Fallback writer used when TensorBoard is unavailable."""
+
+    def add_scalar(self, *args: Any, **kwargs: Any) -> None:
+        return None
+
+    def close(self) -> None:
+        return None
+
+
+def _make_summary_writer(log_dir: Path):
+    """Create a TensorBoard writer without importing TensorFlow."""
+
+    try:
+        # TensorBoard prefers real TensorFlow when it is installed. In this
+        # environment TensorFlow/protobuf can emit noisy compatibility tracebacks
+        # during import, while PyTorch scalar logging only needs TensorBoard's stub.
+        import sys
+        import types
+
+        sys.modules.setdefault(
+            "tensorboard.compat.notf",
+            types.ModuleType("tensorboard.compat.notf"),
+        )
+        from torch.utils.tensorboard import SummaryWriter
+
+        return SummaryWriter(log_dir=str(log_dir))
+    except Exception as exc:  # pragma: no cover - depends on optional package state
+        LOGGER.warning("TensorBoard disabled: %s", exc)
+        return _NoOpSummaryWriter()
+
+
 class Trainer:
     """Minimal teaching trainer (single process; ddp flag reserved)."""
 
@@ -75,6 +109,10 @@ class Trainer:
         if tcfg.ddp:
             LOGGER.warning("training.ddp=true is reserved; running single-process only")
 
+        # Resolve schedule from token budget if provided.
+        tcfg.max_steps = tcfg.resolve_max_steps()
+        tcfg.warmup_steps = tcfg.resolve_warmup_steps()
+
         set_seed(tcfg.seed)
         self.device = select_device(True)
         self.precision, self.autocast_dtype = resolve_precision(tcfg.precision, self.device)
@@ -84,27 +122,47 @@ class Trainer:
         self.scheduler = build_scheduler(self.optimizer, tcfg)
 
         data_dir = self._resolve(tcfg.data_dir)
-        self.dataset = PackedBinaryDataset(data_dir)
+        self.dataset = self._open_dataset(data_dir)
         self.loader = DataLoader(
             self.dataset,
             batch_size=tcfg.micro_batch_size,
             shuffle=True,
             drop_last=True,
-            num_workers=0,
+            num_workers=int(getattr(tcfg, "num_workers", 0) or 0),
+            pin_memory=self.device.type == "cuda",
         )
+        self.eval_loader = None
+        if tcfg.eval_data_dir:
+            eval_dir = self._resolve(tcfg.eval_data_dir)
+            if (eval_dir / "meta.json").exists():
+                self.eval_loader = DataLoader(
+                    self._open_dataset(eval_dir),
+                    batch_size=tcfg.micro_batch_size,
+                    shuffle=False,
+                    drop_last=False,
+                    num_workers=0,
+                )
 
         self.global_step = 0
         self.consumed_tokens = 0
         self.output_dir = self._resolve(tcfg.output_dir)
         self.output_dir.mkdir(parents=True, exist_ok=True)
         self.log_dir = self._resolve(tcfg.log_dir)
-        # Lazy import avoids pulling TensorFlow via tensorboard at module import time.
-        from torch.utils.tensorboard import SummaryWriter
-
-        self.writer = SummaryWriter(log_dir=str(self.log_dir))
+        self.writer = _make_summary_writer(self.log_dir)
         self.history: list[dict[str, Any]] = []
         self.initial_loss: Optional[float] = None
         self._tokens_per_sec_ema: float = 0.0
+        self._smooth_loss = SmoothedValue(50)
+        self._metrics_path = (
+            self._resolve(tcfg.metrics_jsonl) if tcfg.metrics_jsonl else self.log_dir / "metrics.jsonl"
+        )
+        self._metrics_path.parent.mkdir(parents=True, exist_ok=True)
+
+    def _open_dataset(self, data_dir: Path):
+        meta = json.loads((data_dir / "meta.json").read_text(encoding="utf-8"))
+        if "shards" in meta:
+            return PackedShardDataset(data_dir)
+        return PackedBinaryDataset(data_dir)
 
     def _resolve(self, path: str | Path) -> Path:
         p = Path(path)
@@ -154,7 +212,8 @@ class Trainer:
     def evaluate(self, num_batches: int) -> float:
         self.model.eval()
         losses: list[float] = []
-        it = iter(self.loader)
+        loader = self.eval_loader if self.eval_loader is not None else self.loader
+        it = iter(loader)
         for _ in range(num_batches):
             try:
                 input_ids, labels = next(it)
@@ -280,34 +339,57 @@ class Trainer:
 
             if self.global_step % tcfg.log_interval == 0 or self.global_step == tcfg.max_steps:
                 lr = get_lr(self.optimizer)
+                self._smooth_loss.update(last_loss)
+                pnorm = parameter_norm(self.model.parameters())
+                mem_alloc = mem_res = peak = 0.0
+                if self.device.type == "cuda":
+                    mem_alloc = torch.cuda.memory_allocated(self.device) / 1024**3
+                    mem_res = torch.cuda.memory_reserved(self.device) / 1024**3
+                    peak = torch.cuda.max_memory_allocated(self.device) / 1024**3
+                eval_ppl = safe_perplexity(eval_loss) if eval_loss is not None else None
                 record = {
                     "step": self.global_step,
                     "loss": last_loss,
+                    "smoothed_loss": self._smooth_loss.mean,
                     "lr": lr,
                     "grad_norm": grad_norm_f,
+                    "param_norm": pnorm,
                     "tokens_per_sec": self._tokens_per_sec_ema,
                     "step_time": step_dt,
                     "consumed_tokens": self.consumed_tokens,
                     "eval_loss": eval_loss,
+                    "eval_perplexity": eval_ppl,
+                    "gpu_allocated_gb": mem_alloc,
+                    "gpu_reserved_gb": mem_res,
+                    "gpu_peak_gb": peak,
                 }
                 self.history.append(record)
+                with self._metrics_path.open("a", encoding="utf-8") as mf:
+                    mf.write(json.dumps(record) + "\n")
                 self.writer.add_scalar("loss/train", last_loss, self.global_step)
+                self.writer.add_scalar("loss/train_smooth", self._smooth_loss.mean, self.global_step)
                 self.writer.add_scalar("lr", lr, self.global_step)
                 self.writer.add_scalar("grad_norm", grad_norm_f, self.global_step)
+                self.writer.add_scalar("param_norm", pnorm, self.global_step)
                 self.writer.add_scalar("tokens_per_sec", self._tokens_per_sec_ema, self.global_step)
                 self.writer.add_scalar("step_time", step_dt, self.global_step)
                 self.writer.add_scalar("consumed_tokens", self.consumed_tokens, self.global_step)
+                if eval_loss is not None:
+                    self.writer.add_scalar("loss/eval", eval_loss, self.global_step)
+                    self.writer.add_scalar("ppl/eval", eval_ppl, self.global_step)
                 LOGGER.info(
-                    "step=%d loss=%.6f lr=%.6e grad_norm=%.4f tokens/s=%.1f step_time=%.3fs "
-                    "consumed=%d eval=%s",
+                    "step=%d loss=%.6f smooth=%.6f lr=%.6e grad_norm=%.4f tokens/s=%.1f "
+                    "step_time=%.3fs consumed=%d eval=%s ppl=%s",
                     self.global_step,
                     last_loss,
+                    self._smooth_loss.mean,
                     lr,
                     grad_norm_f,
                     self._tokens_per_sec_ema,
                     step_dt,
                     self.consumed_tokens,
                     f"{eval_loss:.6f}" if eval_loss is not None else "-",
+                    f"{eval_ppl:.2f}" if eval_ppl is not None else "-",
                 )
 
             if self.global_step % tcfg.save_interval == 0 or self.global_step == tcfg.max_steps:

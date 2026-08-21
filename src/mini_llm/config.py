@@ -68,14 +68,47 @@ class TrainingConfig:
     eval_batches: int = 4
     resume: str | None = None
     ddp: bool = False  # reserved; FSDP / multi-node out of scope
+    # Phase-2 optional fields
+    target_train_tokens: int | None = None
+    target_validation_tokens: int | None = None
+    warmup_ratio: float | None = None
+    world_size: int = 1
+    num_workers: int = 0
+    metrics_jsonl: str | None = None
+    eval_data_dir: str | None = None
+    prompt_dir: str = "eval"
 
     def __post_init__(self) -> None:
         if self.precision not in {"bf16", "fp32"}:
             raise ValueError(f"unsupported precision: {self.precision}")
         if self.micro_batch_size < 1 or self.gradient_accumulation_steps < 1:
             raise ValueError("batch sizes must be >= 1")
-        if self.max_steps < 1:
-            raise ValueError("max_steps must be >= 1")
+        if self.max_steps < 1 and self.target_train_tokens is None:
+            raise ValueError("max_steps must be >= 1 or target_train_tokens set")
+        if self.warmup_ratio is not None and self.warmup_steps == 20:
+            # allow ratio to override when max_steps known later
+            pass
+
+    def tokens_per_optimizer_step(self) -> int:
+        return (
+            self.micro_batch_size
+            * self.sequence_length
+            * self.gradient_accumulation_steps
+            * self.world_size
+        )
+
+    def resolve_max_steps(self) -> int:
+        if self.target_train_tokens is not None:
+            import math
+
+            tps = max(1, self.tokens_per_optimizer_step())
+            return int(math.ceil(self.target_train_tokens / tps))
+        return self.max_steps
+
+    def resolve_warmup_steps(self) -> int:
+        if self.warmup_ratio is not None:
+            return max(1, int(self.resolve_max_steps() * self.warmup_ratio))
+        return self.warmup_steps
 
 
 @dataclass
